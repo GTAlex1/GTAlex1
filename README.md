@@ -4,7 +4,8 @@ I'm a Multiplatform Application Development (DAM) student. I build desktop softw
 
 ## Featured projects
 
-- **[MisterAI](https://github.com/MisterAI-analitycs/misterai-frontend)** — My first SaaS and my main project. I'm building a platform that uses computer vision to automate tactical analysis of football matches. This link goes to the frontend repository.
+- **[JARVIS](https://github.com/GTAlex1/Jarvis)** — My main project: a Windows assistant for voice and text control, application management and window automation. In development towards its first stable 1.0.0 release as Nexora Assistant.
+- **[MisterAI](https://github.com/MisterAI-analitycs/misterai-frontend)** — My first SaaS, a platform in development that uses computer vision to automate tactical analysis of football matches. This link goes to the frontend repository.
 - **[RLC233](https://github.com/rlc233/rlc233.github.io)** — I built a web photo gallery.
 - **[Panel de jugadores Cádiz](https://github.com/paneldejugadorescadiz/paneldejugadorescadiz.github.io)** — I built a web dashboard for looking up players.
 
