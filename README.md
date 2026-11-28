@@ -1,8 +1,8 @@
 # Hi, I'm Kazus
 
-I build web apps and tools that solve practical problems.
+I'm a Multiplatform Application Development (DAM) student. I build desktop software, web apps and tools that solve practical problems.
 
-## Projects I've built
+## Featured projects
 
 - **[MisterAI](https://github.com/MisterAI-analitycs/misterai-frontend)** — My first SaaS and my main project. I'm building a platform that uses computer vision to automate tactical analysis of football matches. This link goes to the frontend repository.
 - **[RLC233](https://github.com/rlc233/rlc233.github.io)** — I built a web photo gallery.
