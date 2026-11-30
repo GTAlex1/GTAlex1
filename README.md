@@ -1,10 +1,14 @@
 # Hi, I'm Kazus
 
-I build web apps and tools that solve practical problems.
+I build desktop software, web apps and tools that solve practical problems.
 
-## Projects I've built
+## Main projects
 
-- **[MisterAI](https://github.com/MisterAI-analitycs/misterai-frontend)** — My first SaaS and my main project. I'm building a platform that uses computer vision to automate tactical analysis of football matches. This link goes to the frontend repository.
+- **[MisterAI](https://github.com/MisterAI-analitycs/misterai-frontend)** — My first SaaS. I'm building a platform that uses computer vision to automate tactical analysis of football matches. This link goes to the frontend repository.
+- **[JARVIS](https://github.com/GTAlex1/Jarvis)** — A Windows assistant that runs in the background and lets you launch apps and arrange windows with voice or text commands. I’m developing speaker verification and configurable permissions for voice control.
+
+## Other projects
+
 - **[RLC233](https://github.com/rlc233/rlc233.github.io)** — I built a web photo gallery.
 - **[Panel de jugadores Cádiz](https://github.com/paneldejugadorescadiz/paneldejugadorescadiz.github.io)** — I built a web dashboard for looking up players.
 
