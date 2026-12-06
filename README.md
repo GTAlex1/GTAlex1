@@ -6,6 +6,7 @@ I build desktop software, web apps and tools that solve practical problems.
 
 - **[MisterAI](https://github.com/MisterAI-analitycs/misterai-frontend)** — My first SaaS. I'm building a platform that uses computer vision to automate tactical analysis of football matches. This link goes to the frontend repository.
 - **[JARVIS](https://github.com/GTAlex1/Jarvis)** — A Windows assistant that runs in the background and lets you launch apps and arrange windows with voice or text commands. I’m developing speaker verification and configurable permissions for voice control.
+- **[Nihongo no Michi](https://gtalex1.github.io/japones/)** — A Japanese learning app for Spanish speakers, with hiragana flashcards, practice exercises, and offline access.
 
 ## Other projects
 
