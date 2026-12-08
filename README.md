@@ -10,6 +10,7 @@ I build desktop software, web apps and tools that solve practical problems.
 
 ## Other projects
 
+- **[DiagramaDB](https://gtalex1.github.io/BaseDeDatos/ayuda.html)** — Try an editable example in this visual database modeling tool, from entity–relationship diagrams to relational schemas and SQL.
 - **[RLC233](https://github.com/rlc233/rlc233.github.io)** — I built a web photo gallery.
 - **[Panel de jugadores Cádiz](https://github.com/paneldejugadorescadiz/paneldejugadorescadiz.github.io)** — I built a web dashboard for looking up players.
 
